@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Kanit', sans-serif;
+    font-weight: 600;
+    background-color: #404A65;
+    text-align: center;
+}
+
+.coin-container {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin: 72px 0;
+}
+
+.shadow {
+    padding-left: 32px;
+}
+
+.title {
+    font-size: 4rem;
+    color: #ECEDF0;
+    text-shadow: 2px 2px 0px #35383f;
+    -webkit-text-stroke-width: 5px;
+    -webkit-text-stroke-color: #35383f;
+}
+
+.btn {
+    box-shadow: 0px 4px 0px 0px #23649b;
+    background-color: #23649b;
+    text-shadow: 2px 2px 0px #35383f;
+    color: #ECEDF0;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+p {
+    font-size: 1.5rem;
+    color: #ECEDF0;
+}
