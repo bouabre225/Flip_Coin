@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>Flip The Coin Game</title>
 </head>
 <body>
@@ -14,12 +15,12 @@
     </header>
     <main>
         <div class="coin-container">
-            <img src="./assets/heads.svg" alt="Heads">
-            <img src="./assets/tails.svg" alt="Tails">
-            <img src="./assets/shadow.svg" alt="Shadow">
+            <img src="./assets/heads.svg" alt="Heads" id="heads">
+            <img src="./assets/tails.svg" alt="Tails" id="tails" style="display: none;">
+            <img src="./assets/shadow.svg" alt="Shadow" class="shadow" id="shadow">
         </div>
 
-        <p></p>
+        <p id="result">heads</p>
         <div class="container">
             <button type="button" class="btn">Random</button>
         </div>
