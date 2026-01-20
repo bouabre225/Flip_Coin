@@ -3,6 +3,7 @@
 * {
     margin: 0;
     padding: 0;
+    margin-top: 50px;
 }
 body {
     font-family: 'Kanit', sans-serif;
@@ -27,17 +28,19 @@ body {
     font-size: 4rem;
     color: #ECEDF0;
     text-shadow: 2px 2px 0px #35383f;
-    -webkit-text-stroke-width: 5px;
+    -webkit-text-stroke-width: 3px;
     -webkit-text-stroke-color: #35383f;
 }
 
 .btn {
     box-shadow: 0px 4px 0px 0px #23649b;
     background-color: #23649b;
-    text-shadow: 2px 2px 0px #35383f;
     color: #ECEDF0;
-    padding: 10px 20px;
+    padding: 10px;
+    margin-top: 0;
     border-radius: 5px;
+    border: 2px solid #23649b;
+    font-size: 1.25rem;
 }
 
 p {
